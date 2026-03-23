@@ -8,11 +8,3 @@
     ]
   }
 }]
-```
-
-4. Click "Commit changes"
-
-**Step 3: Verify**
-Wait 2 minutes then open:
-```
-https://anarmlesshawk.github.io/.well-known/assetlinks.json
